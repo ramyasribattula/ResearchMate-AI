@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q01",
+    "category": "single_page",
+    "question": "What are the properties of an image formed by a plane mirror?",
+    "should_answer": true,
+    "expected_pages": [4]
+  },
+  {
+    "id": "q02",
+    "category": "single_page",
+    "question": "According to the sign convention in the document, in which direction does incident light travel in diagrams?",
+    "should_answer": true,
+    "expected_pages": [6]
+  },
+  {
+    "id": "q03",
+    "category": "single_page",
+    "question": "How does light travel through an optical fiber?",
+    "should_answer": true,
+    "expected_pages": [8]
+  },
+  {
+    "id": "q04",
+    "category": "multi_page",
+    "question": "What are the conditions for total internal reflection?",
+    "should_answer": true,
+    "expected_pages": [8, 9]
+  },
+  {
+    "id": "q05",
+    "category": "single_page",
+    "question": "What is dispersion of light by a prism, and which color is deviated more?",
+    "should_answer": true,
+    "expected_pages": [9]
+  },
+  {
+    "id": "q06",
+    "category": "formula",
+    "question": "What is the relation between focal length and radius of curvature of a spherical mirror?",
+    "should_answer": true,
+    "expected_pages": [4, 5, 13]
+  },
+  {
+    "id": "q07",
+    "category": "out_of_domain",
+    "question": "Who invented the telephone?",
+    "should_answer": false,
+    "expected_pages": []
+  },
+  {
+    "id": "q08",
+    "category": "out_of_domain",
+    "question": "What is the capital of Japan?",
+    "should_answer": false,
+    "expected_pages": []
+  },
+  {
+    "id": "q09",
+    "category": "near_domain_missing",
+    "question": "What is Newton's second law of motion?",
+    "should_answer": false,
+    "expected_pages": []
+  },
+  {
+    "id": "q10",
+    "category": "near_domain_missing",
+    "question": "How does a compound microscope calculate total magnification?",
+    "should_answer": false,
+    "expected_pages": []
+  }
+]

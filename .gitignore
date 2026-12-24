@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runtime data (uploaded PDFs, FAISS indexes, SQLite DB)
+storage/
+*.db
+*.sqlite3
+sample.pdf
+
+# Environment & IDE
+.env
+.vscode/
+.DS_Store
