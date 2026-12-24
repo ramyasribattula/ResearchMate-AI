@@ -1,5 +1,5 @@
 # ResearchMate AI
-
+![CI](https://github.com/ramyasribattula/ResearchMate-AI/actions/workflows/ci.yml/badge.svg)
 A local, privacy-first **Retrieval-Augmented Generation (RAG)** document assistant built with **FastAPI**, **FAISS**, **SQLite (SQLAlchemy)**, **Ollama (`qwen2.5:3b`)**, and **Streamlit**. Upload PDFs, ask natural-language questions, and receive grounded answers with deduplicated page citations, hallucination guardrails, and persistent Q&A audit logs.
 
 ---
